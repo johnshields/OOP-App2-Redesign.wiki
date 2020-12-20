@@ -15,4 +15,4 @@ The following UML diagram shows a suite of classes in the redesign of the applic
 <img src="https://github.com/johnshields/AOODPP_AII/blob/main/images/design.png">
 </p>
 
-<h3 align="center">END OF DESIGN RATIONAL</h3>
+<h3 align="center">END OF REDESIGN RATIONAL</h3>
